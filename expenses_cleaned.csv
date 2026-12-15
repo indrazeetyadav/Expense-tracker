@@ -1,0 +1,364 @@
+transaction_id,date,description,category,type,amount,payment_method,month,signed_amount
+TXN0001,2026-11-24,Cafe,Food,Expense,471.01,UPI,2026-11,471.01
+TXN0002,2026-10-30,Metro,Transport,Expense,204.9,Cash,2026-10,204.9
+TXN0003,2026-11-29,Internet,Bills,Expense,427.98,UPI,2026-11,427.98
+TXN0004,2026-03-23,Electronics,Shopping,Expense,529.05,UPI,2026-03,529.05
+TXN0005,2026-02-17,Cab,Transport,Expense,1531.59,Net Banking,2026-02,1531.59
+TXN0006,2026-10-02,Snacks,Food,Expense,178.69,Card,2026-10,178.69
+TXN0007,2026-10-23,Groceries,Food,Expense,120.65,UPI,2026-10,120.65
+TXN0008,2026-04-30,Gym,Health,Expense,529.23,Card,2026-04,529.23
+TXN0009,2026-07-01,Cafe,Food,Expense,1275.2,Cash,2026-07,1275.2
+TXN0010,2026-10-01,Mobile Recharge,Bills,Expense,853.58,Cash,2026-10,853.58
+TXN0011,2026-12-17,Metro,Transport,Refund,286.59,Cash,2026-12,-286.59
+TXN0012,2026-10-18,Gym,Health,Expense,414.22,Net Banking,2026-10,414.22
+TXN0013,2026-03-15,Restaurant,Food,Expense,1351.18,Net Banking,2026-03,1351.18
+TXN0014,2026-10-26,Auto,Transport,Expense,1795.29,UPI,2026-10,1795.29
+TXN0015,2026-02-26,Restaurant,Food,Expense,1434.06,Net Banking,2026-02,1434.06
+TXN0016,2026-11-02,,Uncategorised,Expense,1749.1,UPI,2026-11,1749.1
+TXN0017,2026-12-16,Subscription,Entertainment,Expense,1392.73,Cash,2026-12,1392.73
+TXN0018,2026-08-21,Cafe,Food,Expense,1750.52,UPI,2026-08,1750.52
+TXN0019,2026-11-17,Auto,Transport,Expense,309.0,UPI,2026-11,309.0
+TXN0020,2026-11-03,Metro,Transport,Expense,236.89,Card,2026-11,236.89
+TXN0021,2026-05-03,Groceries,Food,Expense,190.75,Cash,2026-05,190.75
+TXN0022,2026-03-07,Personal Items,Shopping,Expense,330.62,Cash,2026-03,330.62
+TXN0023,2026-10-04,Electricity,Bills,Expense,394.03,Card,2026-10,394.03
+TXN0024,2026-08-13,Subscription,Entertainment,Expense,252.97,Cash,2026-08,252.97
+TXN0025,2026-10-29,Groceries,Food,Expense,1285.8,UPI,2026-10,1285.8
+TXN0026,2026-06-19,Restaurant,Food,Expense,530.12,Net Banking,2026-06,530.12
+TXN0027,2026-05-05,Internet,Bills,Expense,375.12,Net Banking,2026-05,375.12
+TXN0028,2026-07-30,Books,Education,Expense,1225.12,Net Banking,2026-07,1225.12
+TXN0029,2026-06-23,Medicine,Health,Expense,477.64,Net Banking,2026-06,477.64
+TXN0030,2026-04-04,Restaurant,Food,Expense,1579.1,UPI,2026-04,1579.1
+TXN0031,2026-01-26,Personal Items,Shopping,Expense,1511.41,Cash,2026-01,1511.41
+TXN0032,2026-03-27,Bus,Transport,Expense,416.2,Net Banking,2026-03,416.2
+TXN0033,2026-01-02,Uncategorised,Other,Expense,1670.67,Net Banking,2026-01,1670.67
+TXN0034,2026-03-21,Restaurant,Food,Expense,1744.93,Card,2026-03,1744.93
+TXN0035,2026-01-30,Snacks,Food,Expense,925.02,UPI,2026-01,925.02
+TXN0036,2026-04-06,Groceries,Food,Expense,1228.37,Cash,2026-04,1228.37
+TXN0037,2026-10-24,Personal Items,Shopping,Expense,184.29,Card,2026-10,184.29
+TXN0038,2026-05-14,Cafe,Food,Expense,460.09,Card,2026-05,460.09
+TXN0039,2026-08-23,Metro,Transport,Expense,56.4,UPI,2026-08,56.4
+TXN0040,2026-02-07,Stationery,Education,Expense,273.12,Cash,2026-02,273.12
+TXN0041,2026-07-09,Bus,Transport,Expense,1507.39,UPI,2026-07,1507.39
+TXN0042,2026-12-08,Gym,Health,Expense,1679.89,Card,2026-12,1679.89
+TXN0043,2026-03-01,Games,Entertainment,Expense,1013.67,Card,2026-03,1013.67
+TXN0044,2026-04-15,Electronics,Shopping,Expense,929.52,UPI,2026-04,929.52
+TXN0045,2026-02-17,Electronics,Shopping,Expense,117.59,Card,2026-02,117.59
+TXN0046,2026-03-24,Electricity,Bills,Expense,1281.97,Cash,2026-03,1281.97
+TXN0047,2026-10-07,Cafe,Food,Expense,1065.22,Card,2026-10,1065.22
+TXN0048,2026-07-06,Movies,Entertainment,Expense,1622.11,UPI,2026-07,1622.11
+TXN0049,2026-07-01,Internet,Bills,Expense,1753.95,Cash,2026-07,1753.95
+TXN0050,2026-03-25,Miscellaneous,Other,Refund,602.42,Net Banking,2026-03,-602.42
+TXN0051,2026-12-09,Medicine,Health,Expense,509.58,UPI,2026-12,509.58
+TXN0052,2026-08-29,Snacks,Food,Expense,655.4,Cash,2026-08,655.4
+TXN0053,2026-01-13,Electronics,Shopping,Expense,617.74,Card,2026-01,617.74
+TXN0054,2026-06-29,Electronics,Shopping,Expense,1235.95,UPI,2026-06,1235.95
+TXN0055,2026-03-01,Gym,Health,Expense,354.28,UPI,2026-03,354.28
+TXN0056,2026-11-02,Cab,Transport,Expense,808.05,Cash,2026-11,808.05
+TXN0057,2026-05-11,Snacks,Food,Expense,42.98,Cash,2026-05,42.98
+TXN0058,2026-07-06,Cab,Transport,Expense,1136.75,Card,2026-07,1136.75
+TXN0059,2026-09-17,Bus,Transport,Expense,614.08,Cash,2026-09,614.08
+TXN0060,2026-08-04,Electronics,Shopping,Expense,1232.08,Card,2026-08,1232.08
+TXN0061,2026-07-27,Books,Education,Expense,574.82,Card,2026-07,574.82
+TXN0062,2026-08-27,Auto,Transport,Expense,939.67,Cash,2026-08,939.67
+TXN0063,2026-12-04,Cafe,Food,Expense,204.36,Card,2026-12,204.36
+TXN0064,2026-04-26,Medicine,Health,Expense,82.99,UPI,2026-04,82.99
+TXN0065,2026-08-22,Auto,Transport,Expense,1304.29,Cash,2026-08,1304.29
+TXN0066,2026-12-02,Clothing,Shopping,Expense,1410.02,Net Banking,2026-12,1410.02
+TXN0067,2026-01-26,Books,Education,Expense,843.37,Card,2026-01,843.37
+TXN0068,2026-08-15,Personal Items,Shopping,Expense,1609.96,Net Banking,2026-08,1609.96
+TXN0069,2026-03-23,Internet,Bills,Expense,832.12,Card,2026-03,832.12
+TXN0070,2026-09-24,Course,Education,Expense,523.29,Card,2026-09,523.29
+TXN0071,2026-06-21,Metro,Transport,Expense,283.54,Cash,2026-06,283.54
+TXN0072,2026-02-02,Cab,Transport,Expense,995.0,Net Banking,2026-02,995.0
+TXN0073,2026-07-19,Games,Entertainment,Refund,710.49,Net Banking,2026-07,-710.49
+TXN0074,2026-01-04,Subscription,Entertainment,Expense,1366.12,Net Banking,2026-01,1366.12
+TXN0075,2026-10-03,Electricity,Bills,Expense,1447.77,Card,2026-10,1447.77
+TXN0076,2026-08-12,Exam Fee,Education,Expense,631.59,Cash,2026-08,631.59
+TXN0077,2026-08-28,Games,Entertainment,Expense,980.06,UPI,2026-08,980.06
+TXN0078,2026-02-12,Clothing,Shopping,Expense,1565.66,Card,2026-02,1565.66
+TXN0079,2026-04-19,Stationery,Education,Expense,1379.76,Net Banking,2026-04,1379.76
+TXN0080,2026-05-10,Gym,Health,Expense,74.11,Card,2026-05,74.11
+TXN0081,2026-04-25,Personal Items,Shopping,Refund,235.46,Cash,2026-04,-235.46
+TXN0082,2026-05-03,Groceries,Food,Expense,1032.59,Card,2026-05,1032.59
+TXN0083,2026-03-27,Personal Items,Shopping,Expense,1304.31,Card,2026-03,1304.31
+TXN0084,2026-02-25,Stationery,Education,Expense,1053.4,Cash,2026-02,1053.4
+TXN0085,2026-02-08,Personal Items,Shopping,Expense,467.41,UPI,2026-02,467.41
+TXN0086,2026-10-17,Internet,Bills,Expense,977.63,Card,2026-10,977.63
+TXN0087,2026-01-07,Gym,Health,Expense,225.75,Net Banking,2026-01,225.75
+TXN0088,2026-12-29,Restaurant,Food,Expense,1331.48,Net Banking,2026-12,1331.48
+TXN0089,2026-08-27,Cab,Transport,Expense,607.26,Card,2026-08,607.26
+TXN0090,2026-08-19,Snacks,Food,Expense,1042.94,Net Banking,2026-08,1042.94
+TXN0091,2026-06-16,Restaurant,Food,Expense,664.49,Card,2026-06,664.49
+TXN0092,2026-10-12,Restaurant,Food,Expense,190.68,Cash,2026-10,190.68
+TXN0093,2026-12-20,Exam Fee,Education,Refund,270.68,Cash,2026-12,-270.68
+TXN0094,2026-06-06,Electronics,Shopping,Expense,872.94,Card,2026-06,872.94
+TXN0095,2026-06-30,Internet,Bills,Expense,579.66,Card,2026-06,579.66
+TXN0096,2026-03-03,Electricity,Bills,Expense,365.86,Card,2026-03,365.86
+TXN0097,2026-02-21,,Uncategorised,Expense,440.37,Cash,2026-02,440.37
+TXN0098,2026-05-21,Groceries,Food,Expense,1013.91,Net Banking,2026-05,1013.91
+TXN0099,2026-02-22,Doctor,Health,Expense,540.44,UPI,2026-02,540.44
+TXN0100,2026-05-10,Subscription,Entertainment,Expense,240.79,UPI,2026-05,240.79
+TXN0101,2026-03-19,Cafe,Food,Expense,189.92,Net Banking,2026-03,189.92
+TXN0102,2026-11-07,Personal Items,Shopping,Expense,437.21,Net Banking,2026-11,437.21
+TXN0103,2026-06-02,Gym,Health,Expense,577.47,UPI,2026-06,577.47
+TXN0104,2026-04-17,Electronics,Shopping,Expense,1202.35,UPI,2026-04,1202.35
+TXN0105,2026-03-22,Snacks,Food,Expense,1253.29,Card,2026-03,1253.29
+TXN0106,2026-12-28,Bus,Transport,Expense,165.28,Cash,2026-12,165.28
+TXN0107,2026-08-06,Restaurant,Food,Expense,1179.84,UPI,2026-08,1179.84
+TXN0108,2026-01-31,Cafe,Food,Expense,1087.28,Net Banking,2026-01,1087.28
+TXN0109,2026-03-05,Stationery,Education,Expense,1271.53,Net Banking,2026-03,1271.53
+TXN0110,2026-08-13,Groceries,Food,Expense,1605.38,UPI,2026-08,1605.38
+TXN0111,2026-02-16,Groceries,Food,Expense,1799.25,UPI,2026-02,1799.25
+TXN0112,2026-03-31,Exam Fee,Education,Expense,1652.29,Net Banking,2026-03,1652.29
+TXN0113,2026-02-16,Exam Fee,Education,Expense,626.62,Card,2026-02,626.62
+TXN0114,2026-07-30,Electronics,Shopping,Expense,1206.15,UPI,2026-07,1206.15
+TXN0115,2026-08-21,Cafe,Food,Expense,608.96,UPI,2026-08,608.96
+TXN0116,2026-12-03,Gym,Health,Expense,767.32,Net Banking,2026-12,767.32
+TXN0117,2026-11-17,Metro,Transport,Expense,398.26,Net Banking,2026-11,398.26
+TXN0118,2026-12-24,Books,Education,Expense,1752.74,Cash,2026-12,1752.74
+TXN0119,2026-06-09,Exam Fee,Education,Expense,204.05,Net Banking,2026-06,204.05
+TXN0120,2026-03-02,Clothing,Shopping,Expense,917.14,Card,2026-03,917.14
+TXN0121,2026-08-01,Gym,Health,Expense,468.97,Cash,2026-08,468.97
+TXN0122,2026-02-05,Snacks,Food,Expense,638.18,UPI,2026-02,638.18
+TXN0123,2026-05-25,Electricity,Bills,Expense,1060.67,Net Banking,2026-05,1060.67
+TXN0124,2026-10-03,Stationery,Education,Expense,1011.37,Card,2026-10,1011.37
+TXN0125,2026-04-07,Miscellaneous,Other,Expense,1046.36,UPI,2026-04,1046.36
+TXN0126,2026-06-12,Electricity,Bills,Expense,1647.64,Cash,2026-06,1647.64
+TXN0127,2026-09-11,Miscellaneous,Other,Expense,924.03,Net Banking,2026-09,924.03
+TXN0128,2026-02-21,Exam Fee,Education,Expense,67.01,Cash,2026-02,67.01
+TXN0129,2026-02-08,Stationery,Education,Expense,635.87,Card,2026-02,635.87
+TXN0130,2026-12-12,Gym,Health,Expense,1719.29,Net Banking,2026-12,1719.29
+TXN0131,2026-10-05,Groceries,Food,Expense,453.2,Cash,2026-10,453.2
+TXN0132,2026-02-16,Metro,Transport,Expense,1378.25,Cash,2026-02,1378.25
+TXN0133,2026-12-22,Metro,Transport,Expense,120.94,Card,2026-12,120.94
+TXN0134,2026-08-09,Snacks,Food,Expense,1036.03,UPI,2026-08,1036.03
+TXN0135,2026-11-09,Doctor,Health,Expense,1242.32,Cash,2026-11,1242.32
+TXN0136,2026-08-25,Electronics,Shopping,Refund,653.47,Cash,2026-08,-653.47
+TXN0137,2026-02-07,Cab,Transport,Expense,1778.27,Card,2026-02,1778.27
+TXN0138,2026-08-22,Medicine,Health,Expense,1798.9,Net Banking,2026-08,1798.9
+TXN0139,2026-10-20,Cab,Transport,Expense,1787.14,Net Banking,2026-10,1787.14
+TXN0140,2026-05-21,Groceries,Food,Expense,1642.69,Card,2026-05,1642.69
+TXN0141,2026-04-28,Electronics,Shopping,Expense,425.45,Cash,2026-04,425.45
+TXN0142,2026-11-18,Groceries,Food,Expense,583.72,Cash,2026-11,583.72
+TXN0143,2026-02-16,Subscription,Entertainment,Expense,1355.57,Card,2026-02,1355.57
+TXN0144,2026-09-29,Stationery,Education,Expense,1501.63,Net Banking,2026-09,1501.63
+TXN0145,2026-06-01,Internet,Bills,Expense,1455.45,Cash,2026-06,1455.45
+TXN0146,2026-12-13,Internet,Bills,Expense,1742.39,Net Banking,2026-12,1742.39
+TXN0147,2026-01-08,Groceries,Food,Expense,840.42,Net Banking,2026-01,840.42
+TXN0148,2026-11-23,Movies,Entertainment,Expense,1227.71,Card,2026-11,1227.71
+TXN0149,2026-11-09,Groceries,Food,Expense,1158.31,Net Banking,2026-11,1158.31
+TXN0150,2026-03-01,Groceries,Food,Expense,575.68,Cash,2026-03,575.68
+TXN0151,2026-07-18,Exam Fee,Education,Expense,1073.72,UPI,2026-07,1073.72
+TXN0152,2026-09-08,Electronics,Shopping,Expense,97.58,Cash,2026-09,97.58
+TXN0153,2026-07-05,Cafe,Food,Expense,998.26,Net Banking,2026-07,998.26
+TXN0154,2026-05-22,Groceries,Food,Expense,1710.26,Cash,2026-05,1710.26
+TXN0155,2026-11-25,Clothing,Shopping,Expense,129.02,Cash,2026-11,129.02
+TXN0156,2026-02-05,Doctor,Health,Expense,404.6,Card,2026-02,404.6
+TXN0157,2026-03-17,Electricity,Bills,Expense,44.99,Cash,2026-03,44.99
+TXN0158,2026-10-04,Restaurant,Food,Expense,233.47,Card,2026-10,233.47
+TXN0159,2026-05-02,Clothing,Shopping,Expense,346.67,UPI,2026-05,346.67
+TXN0160,2026-02-02,Stationery,Education,Expense,943.3,UPI,2026-02,943.3
+TXN0161,2026-12-04,Exam Fee,Education,Refund,798.94,Net Banking,2026-12,-798.94
+TXN0162,2026-12-18,Snacks,Food,Expense,169.34,UPI,2026-12,169.34
+TXN0163,2026-03-06,Cafe,Food,Expense,710.39,Net Banking,2026-03,710.39
+TXN0164,2026-02-20,Mobile Recharge,Bills,Expense,1540.92,Cash,2026-02,1540.92
+TXN0165,2026-08-09,Course,Education,Expense,768.31,UPI,2026-08,768.31
+TXN0166,2026-06-10,Cab,Transport,Expense,698.77,UPI,2026-06,698.77
+TXN0167,2026-02-16,Medicine,Health,Expense,800.1,Cash,2026-02,800.1
+TXN0168,2026-10-12,Cafe,Food,Expense,1219.22,Net Banking,2026-10,1219.22
+TXN0169,2026-01-27,Uncategorised,Other,Expense,658.9,Net Banking,2026-01,658.9
+TXN0170,2026-04-25,Gym,Health,Expense,1527.86,Cash,2026-04,1527.86
+TXN0171,2026-08-08,Doctor,Health,Expense,1119.89,Card,2026-08,1119.89
+TXN0172,2026-01-15,Cafe,Food,Expense,1661.91,Cash,2026-01,1661.91
+TXN0173,2026-10-17,Clothing,Shopping,Expense,289.7,Cash,2026-10,289.7
+TXN0174,2026-07-12,Cab,Transport,Expense,317.04,UPI,2026-07,317.04
+TXN0175,2026-01-27,Groceries,Food,Expense,1226.18,Net Banking,2026-01,1226.18
+TXN0176,2026-11-07,Cab,Transport,Expense,419.4,UPI,2026-11,419.4
+TXN0177,2026-05-26,Personal Items,Shopping,Expense,896.47,Net Banking,2026-05,896.47
+TXN0178,2026-11-03,Restaurant,Food,Expense,570.5,Card,2026-11,570.5
+TXN0179,2026-05-29,Metro,Transport,Expense,915.4,Cash,2026-05,915.4
+TXN0180,2026-09-14,Stationery,Education,Expense,166.85,UPI,2026-09,166.85
+TXN0181,2026-08-24,Subscription,Entertainment,Expense,1053.34,Net Banking,2026-08,1053.34
+TXN0182,2026-05-29,Groceries,Food,Expense,1740.51,Net Banking,2026-05,1740.51
+TXN0183,2026-12-20,Movies,Entertainment,Expense,808.61,Net Banking,2026-12,808.61
+TXN0184,2026-09-26,Cafe,Food,Expense,1352.62,UPI,2026-09,1352.62
+TXN0185,2026-09-19,Personal Items,Shopping,Expense,937.52,Cash,2026-09,937.52
+TXN0186,2026-05-01,Cafe,Food,Expense,387.2,UPI,2026-05,387.2
+TXN0187,2026-04-01,Uncategorised,Other,Expense,856.56,Card,2026-04,856.56
+TXN0188,2026-11-18,Bus,Transport,Expense,160.18,Card,2026-11,160.18
+TXN0189,2026-10-30,Groceries,Food,Expense,586.32,Card,2026-10,586.32
+TXN0190,2026-02-09,Clothing,Shopping,Expense,1122.41,UPI,2026-02,1122.41
+TXN0191,2026-08-19,Games,Entertainment,Expense,1187.23,Cash,2026-08,1187.23
+TXN0192,2026-02-01,Stationery,Education,Expense,1769.0,UPI,2026-02,1769.0
+TXN0193,2026-05-07,Internet,Bills,Expense,962.36,Card,2026-05,962.36
+TXN0194,2026-07-18,Cab,Transport,Expense,1234.86,Card,2026-07,1234.86
+TXN0195,2026-02-03,Bus,Transport,Expense,540.1,Cash,2026-02,540.1
+TXN0196,2026-06-20,Restaurant,Food,Expense,1653.47,Net Banking,2026-06,1653.47
+TXN0197,2026-03-08,Clothing,Shopping,Expense,584.86,Cash,2026-03,584.86
+TXN0198,2026-12-10,Electricity,Bills,Expense,1795.01,Net Banking,2026-12,1795.01
+TXN0199,2026-09-18,Cab,Transport,Expense,583.6,Net Banking,2026-09,583.6
+TXN0200,2026-04-09,Restaurant,Food,Expense,312.7,UPI,2026-04,312.7
+TXN0201,2026-12-05,Auto,Transport,Expense,1091.15,Cash,2026-12,1091.15
+TXN0202,2026-08-13,Cafe,Food,Expense,1230.4,Card,2026-08,1230.4
+TXN0203,2026-08-18,Restaurant,Food,Expense,584.66,Cash,2026-08,584.66
+TXN0204,2026-07-08,Personal Items,Shopping,Expense,1772.61,Net Banking,2026-07,1772.61
+TXN0205,2026-09-15,Course,Education,Expense,1477.73,Card,2026-09,1477.73
+TXN0206,2026-01-27,Electronics,Shopping,Expense,1015.99,UPI,2026-01,1015.99
+TXN0207,2026-05-26,Restaurant,Food,Expense,520.11,Net Banking,2026-05,520.11
+TXN0208,2026-02-16,Movies,Entertainment,Expense,1477.4,Net Banking,2026-02,1477.4
+TXN0209,2026-01-28,Cab,Transport,Expense,454.97,UPI,2026-01,454.97
+TXN0210,2026-06-13,Games,Entertainment,Expense,1183.93,Card,2026-06,1183.93
+TXN0211,2026-08-30,Clothing,Shopping,Expense,1375.56,UPI,2026-08,1375.56
+TXN0212,2026-01-10,Restaurant,Food,Expense,1005.9,UPI,2026-01,1005.9
+TXN0213,2026-05-28,Groceries,Food,Expense,124.04,Net Banking,2026-05,124.04
+TXN0214,2026-02-02,Snacks,Food,Refund,436.53,Cash,2026-02,-436.53
+TXN0215,2026-05-30,Cab,Transport,Expense,463.39,UPI,2026-05,463.39
+TXN0216,2026-09-26,Miscellaneous,Other,Expense,1717.99,UPI,2026-09,1717.99
+TXN0217,2026-07-19,Medicine,Health,Expense,1158.78,UPI,2026-07,1158.78
+TXN0218,2026-07-02,Internet,Bills,Expense,464.38,Card,2026-07,464.38
+TXN0219,2026-03-10,Cafe,Food,Expense,1471.78,Net Banking,2026-03,1471.78
+TXN0220,2026-12-23,Course,Education,Expense,1468.24,Net Banking,2026-12,1468.24
+TXN0221,2026-01-19,Metro,Transport,Expense,1432.35,Card,2026-01,1432.35
+TXN0222,2026-09-21,Bus,Transport,Expense,485.83,Card,2026-09,485.83
+TXN0223,2026-01-25,Gym,Health,Expense,520.86,Net Banking,2026-01,520.86
+TXN0224,2026-08-14,Subscription,Entertainment,Expense,636.7,Card,2026-08,636.7
+TXN0225,2026-09-23,Groceries,Food,Expense,1319.66,Cash,2026-09,1319.66
+TXN0226,2026-10-07,Metro,Transport,Expense,180.92,Net Banking,2026-10,180.92
+TXN0227,2026-03-27,Electronics,Shopping,Expense,826.95,Net Banking,2026-03,826.95
+TXN0228,2026-05-21,Clothing,Shopping,Expense,172.07,Cash,2026-05,172.07
+TXN0229,2026-01-16,Snacks,Food,Expense,101.25,Card,2026-01,101.25
+TXN0230,2026-07-05,Metro,Transport,Expense,1104.97,Card,2026-07,1104.97
+TXN0231,2026-08-16,Electricity,Bills,Expense,282.34,Card,2026-08,282.34
+TXN0232,2026-05-08,Miscellaneous,Other,Expense,1334.79,UPI,2026-05,1334.79
+TXN0233,2026-05-15,Electricity,Bills,Expense,825.44,Net Banking,2026-05,825.44
+TXN0234,2026-04-13,Groceries,Food,Expense,835.6,UPI,2026-04,835.6
+TXN0235,2026-12-16,Uncategorised,Other,Expense,1215.4,Card,2026-12,1215.4
+TXN0236,2026-06-03,Doctor,Health,Expense,1288.83,Card,2026-06,1288.83
+TXN0237,2026-09-18,Restaurant,Food,Expense,1434.04,Card,2026-09,1434.04
+TXN0238,2026-10-11,Exam Fee,Education,Expense,1454.44,UPI,2026-10,1454.44
+TXN0239,2026-02-03,Bus,Transport,Expense,965.22,UPI,2026-02,965.22
+TXN0240,2026-03-06,Miscellaneous,Other,Expense,831.96,Cash,2026-03,831.96
+TXN0241,2026-03-08,Metro,Transport,Expense,1503.25,Cash,2026-03,1503.25
+TXN0242,2026-06-15,Movies,Entertainment,Expense,649.0,UPI,2026-06,649.0
+TXN0243,2026-05-09,Cafe,Food,Expense,260.3,Cash,2026-05,260.3
+TXN0244,2026-10-31,Movies,Entertainment,Expense,341.31,Card,2026-10,341.31
+TXN0245,2026-10-16,Groceries,Food,Expense,182.95,Card,2026-10,182.95
+TXN0246,2026-11-30,Snacks,Food,Refund,716.75,Card,2026-11,-716.75
+TXN0247,2026-09-05,Snacks,Food,Expense,563.48,Net Banking,2026-09,563.48
+TXN0248,2026-08-01,Course,Education,Expense,638.74,Card,2026-08,638.74
+TXN0249,2026-06-26,Miscellaneous,Other,Expense,1378.77,Cash,2026-06,1378.77
+TXN0250,2026-08-27,Snacks,Food,Expense,476.34,Net Banking,2026-08,476.34
+TXN0251,2026-11-12,Auto,Transport,Expense,1471.72,Cash,2026-11,1471.72
+TXN0252,2026-03-23,,Uncategorised,Expense,917.82,Net Banking,2026-03,917.82
+TXN0253,2026-09-16,Course,Education,Expense,418.65,Net Banking,2026-09,418.65
+TXN0254,2026-11-02,,Uncategorised,Expense,1223.64,UPI,2026-11,1223.64
+TXN0255,2026-08-09,Cafe,Food,Expense,1320.41,Net Banking,2026-08,1320.41
+TXN0256,2026-01-27,Course,Education,Expense,678.04,Net Banking,2026-01,678.04
+TXN0257,2026-10-09,Groceries,Food,Expense,266.45,Card,2026-10,266.45
+TXN0258,2026-10-13,Movies,Entertainment,Expense,390.34,UPI,2026-10,390.34
+TXN0259,2026-01-20,Cafe,Food,Expense,1454.98,Cash,2026-01,1454.98
+TXN0260,2026-06-17,Subscription,Entertainment,Expense,326.0,Card,2026-06,326.0
+TXN0261,2026-10-31,Bus,Transport,Expense,1287.38,Card,2026-10,1287.38
+TXN0262,2026-06-19,Electronics,Shopping,Expense,1067.32,UPI,2026-06,1067.32
+TXN0263,2026-11-02,Course,Education,Expense,1309.66,Net Banking,2026-11,1309.66
+TXN0264,2026-03-17,Medicine,Health,Expense,95.56,UPI,2026-03,95.56
+TXN0265,2026-08-14,Auto,Transport,Expense,766.81,Net Banking,2026-08,766.81
+TXN0266,2026-02-01,Electricity,Bills,Expense,404.92,Net Banking,2026-02,404.92
+TXN0267,2026-06-10,Uncategorised,Other,Expense,1645.34,Card,2026-06,1645.34
+TXN0268,2026-11-09,Course,Education,Expense,531.05,Card,2026-11,531.05
+TXN0269,2026-05-28,Electricity,Bills,Expense,1280.78,Card,2026-05,1280.78
+TXN0270,2026-05-28,Snacks,Food,Expense,1616.54,Cash,2026-05,1616.54
+TXN0271,2026-05-29,Groceries,Food,Expense,649.6,Net Banking,2026-05,649.6
+TXN0272,2026-04-20,Cafe,Food,Expense,1682.12,Cash,2026-04,1682.12
+TXN0273,2026-05-05,Restaurant,Food,Expense,1162.78,Net Banking,2026-05,1162.78
+TXN0274,2026-02-21,Clothing,Shopping,Expense,49.12,Net Banking,2026-02,49.12
+TXN0275,2026-12-01,Subscription,Entertainment,Expense,880.31,Card,2026-12,880.31
+TXN0276,2026-05-27,Clothing,Shopping,Expense,1188.05,UPI,2026-05,1188.05
+TXN0277,2026-03-31,Auto,Transport,Refund,677.15,Cash,2026-03,-677.15
+TXN0278,2026-05-29,Medicine,Health,Expense,565.17,Card,2026-05,565.17
+TXN0279,2026-05-26,Exam Fee,Education,Expense,1605.1,Card,2026-05,1605.1
+TXN0280,2026-04-09,Gym,Health,Expense,325.99,Cash,2026-04,325.99
+TXN0281,2026-01-08,Internet,Bills,Expense,1039.29,Net Banking,2026-01,1039.29
+TXN0282,2026-08-07,Books,Education,Expense,745.47,Net Banking,2026-08,745.47
+TXN0283,2026-06-15,Movies,Entertainment,Expense,498.98,Card,2026-06,498.98
+TXN0284,2026-06-04,Personal Items,Shopping,Expense,60.13,UPI,2026-06,60.13
+TXN0285,2026-12-08,Cafe,Food,Expense,321.1,Card,2026-12,321.1
+TXN0286,2026-12-20,Cafe,Food,Expense,686.88,Net Banking,2026-12,686.88
+TXN0287,2026-03-20,Stationery,Education,Expense,771.89,Cash,2026-03,771.89
+TXN0288,2026-05-07,Personal Items,Shopping,Expense,1576.72,Card,2026-05,1576.72
+TXN0289,2026-02-09,Movies,Entertainment,Expense,148.69,Cash,2026-02,148.69
+TXN0290,2026-03-26,Bus,Transport,Expense,244.58,UPI,2026-03,244.58
+TXN0291,2026-09-19,Metro,Transport,Expense,838.04,UPI,2026-09,838.04
+TXN0292,2026-10-14,Stationery,Education,Expense,1312.97,Cash,2026-10,1312.97
+TXN0293,2026-10-24,Snacks,Food,Expense,646.37,UPI,2026-10,646.37
+TXN0294,2026-08-30,Snacks,Food,Expense,356.77,Net Banking,2026-08,356.77
+TXN0295,2026-07-11,Uncategorised,Other,Expense,829.43,UPI,2026-07,829.43
+TXN0296,2026-12-16,Miscellaneous,Other,Expense,1190.22,Net Banking,2026-12,1190.22
+TXN0297,2026-09-28,Restaurant,Food,Expense,1509.29,Net Banking,2026-09,1509.29
+TXN0298,2026-12-11,Internet,Bills,Expense,976.2,Card,2026-12,976.2
+TXN0299,2026-03-21,Groceries,Food,Expense,96.7,UPI,2026-03,96.7
+TXN0300,2026-05-04,Groceries,Food,Expense,1085.34,UPI,2026-05,1085.34
+TXN0301,2026-05-06,Internet,Bills,Expense,812.57,UPI,2026-05,812.57
+TXN0302,2026-03-13,Stationery,Education,Expense,452.12,Card,2026-03,452.12
+TXN0303,2026-05-02,Auto,Transport,Expense,1774.82,Card,2026-05,1774.82
+TXN0304,2026-02-01,Course,Education,Expense,1141.75,Card,2026-02,1141.75
+TXN0305,2026-11-26,Personal Items,Shopping,Expense,600.97,Net Banking,2026-11,600.97
+TXN0306,2026-04-05,Internet,Bills,Expense,464.1,Cash,2026-04,464.1
+TXN0307,2026-08-26,Games,Entertainment,Expense,766.31,Net Banking,2026-08,766.31
+TXN0308,2026-05-05,Cafe,Food,Expense,1178.2,UPI,2026-05,1178.2
+TXN0309,2026-10-02,Mobile Recharge,Bills,Expense,130.7,UPI,2026-10,130.7
+TXN0310,2026-02-07,Restaurant,Food,Expense,883.73,UPI,2026-02,883.73
+TXN0311,2026-04-19,Games,Entertainment,Expense,246.48,Cash,2026-04,246.48
+TXN0312,2026-12-23,Clothing,Shopping,Expense,738.07,Card,2026-12,738.07
+TXN0313,2026-07-14,Stationery,Education,Expense,582.82,Net Banking,2026-07,582.82
+TXN0314,2026-02-20,Doctor,Health,Expense,866.3,Card,2026-02,866.3
+TXN0315,2026-06-10,Auto,Transport,Refund,464.98,Net Banking,2026-06,-464.98
+TXN0316,2026-06-01,Cafe,Food,Expense,444.83,Card,2026-06,444.83
+TXN0317,2026-05-12,Internet,Bills,Expense,1741.05,Cash,2026-05,1741.05
+TXN0318,2026-06-30,Snacks,Food,Expense,363.92,UPI,2026-06,363.92
+TXN0319,2026-09-26,Groceries,Food,Expense,1703.53,Net Banking,2026-09,1703.53
+TXN0320,2026-03-12,Medicine,Health,Expense,159.62,Net Banking,2026-03,159.62
+TXN0321,2026-07-11,Snacks,Food,Refund,449.16,UPI,2026-07,-449.16
+TXN0322,2026-09-29,Electricity,Bills,Refund,659.87,Cash,2026-09,-659.87
+TXN0323,2026-02-24,Games,Entertainment,Expense,302.06,Card,2026-02,302.06
+TXN0324,2026-05-17,Mobile Recharge,Bills,Expense,696.57,Cash,2026-05,696.57
+TXN0325,2026-06-03,Clothing,Shopping,Expense,1190.57,UPI,2026-06,1190.57
+TXN0326,2026-07-27,Bus,Transport,Refund,178.54,Net Banking,2026-07,-178.54
+TXN0327,2026-11-27,Electricity,Bills,Expense,1760.1,UPI,2026-11,1760.1
+TXN0328,2026-04-28,Snacks,Food,Expense,517.13,Card,2026-04,517.13
+TXN0329,2026-10-06,,Uncategorised,Expense,355.66,Cash,2026-10,355.66
+TXN0330,2026-10-28,Snacks,Food,Expense,1674.82,Net Banking,2026-10,1674.82
+TXN0331,2026-12-13,Subscription,Entertainment,Expense,715.57,UPI,2026-12,715.57
+TXN0332,2026-09-14,Internet,Bills,Expense,134.51,Card,2026-09,134.51
+TXN0333,2026-11-06,Electricity,Bills,Expense,738.2,Card,2026-11,738.2
+TXN0334,2026-08-19,Stationery,Education,Expense,1013.35,Net Banking,2026-08,1013.35
+TXN0335,2026-02-13,Internet,Bills,Expense,1444.58,Cash,2026-02,1444.58
+TXN0336,2026-07-14,Electricity,Bills,Expense,311.53,UPI,2026-07,311.53
+TXN0337,2026-01-03,Subscription,Entertainment,Expense,673.45,Cash,2026-01,673.45
+TXN0338,2026-08-09,Bus,Transport,Expense,221.8,Card,2026-08,221.8
+TXN0339,2026-07-17,Snacks,Food,Expense,722.53,Cash,2026-07,722.53
+TXN0340,2026-10-20,Exam Fee,Education,Expense,338.32,Cash,2026-10,338.32
+TXN0341,2026-02-02,Cafe,Food,Expense,781.14,Card,2026-02,781.14
+TXN0342,2026-05-07,Internet,Bills,Expense,1085.1,Card,2026-05,1085.1
+TXN0343,2026-01-04,Subscription,Entertainment,Expense,1521.24,Net Banking,2026-01,1521.24
+TXN0344,2026-06-21,Auto,Transport,Expense,568.77,Net Banking,2026-06,568.77
+TXN0345,2026-06-10,Snacks,Food,Expense,1744.96,Net Banking,2026-06,1744.96
+TXN0346,2026-10-22,Internet,Bills,Expense,701.86,UPI,2026-10,701.86
+TXN0347,2026-10-16,Restaurant,Food,Expense,1239.81,Net Banking,2026-10,1239.81
+TXN0348,2026-12-29,Cafe,Food,Expense,1503.06,Net Banking,2026-12,1503.06
+TXN0349,2026-12-11,Stationery,Education,Expense,465.96,Net Banking,2026-12,465.96
+TXN0350,2026-02-07,Bus,Transport,Expense,1064.75,Net Banking,2026-02,1064.75
+TXN0351,2026-10-06,Cafe,Food,Expense,1274.88,UPI,2026-10,1274.88
+TXN0352,2026-02-25,Electricity,Bills,Expense,1209.86,Net Banking,2026-02,1209.86
+TXN0353,2026-06-19,Uncategorised,Other,Expense,226.46,Cash,2026-06,226.46
+TXN0354,2026-08-17,Bus,Transport,Expense,1399.32,Card,2026-08,1399.32
+TXN0355,2026-01-13,Stationery,Education,Expense,772.12,Cash,2026-01,772.12
+TXN0356,2026-06-28,Bus,Transport,Expense,1420.32,UPI,2026-06,1420.32
+TXN0357,2026-08-13,Internet,Bills,Expense,601.28,UPI,2026-08,601.28
+TXN0358,2026-01-12,Doctor,Health,Expense,232.48,Cash,2026-01,232.48
+TXN0359,2026-09-22,Restaurant,Food,Expense,622.54,Net Banking,2026-09,622.54
+TXN0360,2026-11-19,Snacks,Food,Expense,736.22,Net Banking,2026-11,736.22
+TXN0361,2026-12-31,Year-end groceries,Food,Expense,1250.0,UPI,2026-12,1250.0
+TXN0362,2026-12-31,Returned item,Shopping,Refund,499.0,Card,2026-12,-499.0
+TXN0363,2026-06-30,Unclassified purchase,Uncategorised,Expense,250.0,Cash,2026-06,250.0

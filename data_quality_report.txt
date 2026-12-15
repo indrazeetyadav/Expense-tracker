@@ -1,0 +1,10 @@
+DATA QUALITY REPORT
+Rows in source: 363
+Duplicate transaction IDs removed: 0
+Invalid dates removed: 0
+Invalid amounts removed: 0
+Negative amounts removed: 0
+Rows after cleaning: 363
+Uncategorised transactions remaining: 6
+Refund treatment: refunds are subtracted from expenses to calculate net spend.
+Month grouping: calendar month derived from transaction date.
